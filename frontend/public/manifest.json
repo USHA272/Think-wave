@@ -1,0 +1,9 @@
+{
+  "name": "GHOST PAPER — Enterprise Cybersecurity Exam Ecosystem",
+  "short_name": "GHOST PAPER",
+  "description": "Secure, resilient and traceable examination management ecosystem",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#060B16",
+  "theme_color": "#2563EB"
+}

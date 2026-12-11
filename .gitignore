@@ -1,0 +1,21 @@
+# Secrets & local environments
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.db
+*.npz
+dev_trustee_keys.json
+backend/tools/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+dist/
+.vercel/
